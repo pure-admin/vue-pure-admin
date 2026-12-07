@@ -31,9 +31,6 @@ allowBuilds:
   core-js: true
   typeit: true
 
-
-
-
-
-
-
+permissions:
+  vue-virtual-scroller:
+    skills: false
