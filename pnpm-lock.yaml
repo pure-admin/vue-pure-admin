@@ -147,8 +147,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0(vue@3.5.47(typescript@6.0.3))
       vditor:
-        specifier: ^3.11.3
-        version: 3.11.3
+        specifier: ^4.0.1
+        version: 4.0.1
       version-rocket:
         specifier: ^1.7.4
         version: 1.7.4(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
@@ -4871,8 +4871,8 @@ packages:
   vanilla-picker@2.12.3:
     resolution: {integrity: sha512-qVkT1E7yMbUsB2mmJNFmaXMWE2hF8ffqzMMwe9zdAikd8u2VfnsVY2HQcOUi2F38bgbxzlJBEdS1UUhOXdF9GQ==}
 
-  vditor@3.11.3:
-    resolution: {integrity: sha512-9SXqM81fFbQJoOiRIxYj7TJmIhh1nfNyZ4fpAlicL+zc4DvGKhfppIhlVN0rN/Ks3uthjy8VaQqh2Dw1HTXUCA==}
+  vditor@4.0.1:
+    resolution: {integrity: sha512-CyajvPNE8fjCgEAzAaSxVEEWwQMJ5FTIVkNn3k+5IRaldqGwPRr8Dx2QLALHGCby8L/AJ6pQXjXiSPUGhHGmDw==}
 
   verkit@0.5.0:
     resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
@@ -9642,7 +9642,7 @@ snapshots:
     dependencies:
       '@sphinxxxx/color-conversion': 2.2.2
 
-  vditor@3.11.3:
+  vditor@4.0.1:
     dependencies:
       diff-match-patch: 1.0.5
 

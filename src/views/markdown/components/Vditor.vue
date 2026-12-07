@@ -81,7 +81,7 @@ watch(
     const { pause } = useIntervalFn(() => {
       if (editor.value.vditor) {
         newVal
-          ? editor.value.setTheme("dark", "dark", "rose-pine")
+          ? editor.value.setTheme("dark", "dark", "github-dark")
           : editor.value.setTheme("classic", "light", "github");
         pause();
       }
