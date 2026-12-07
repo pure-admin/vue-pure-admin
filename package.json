@@ -108,7 +108,7 @@
     "vue3-puzzle-vcode": "^1.1.7",
     "vuedraggable": "^4.1.0",
     "vxe-table": "4.6.25",
-    "wavesurfer.js": "^7.12.12",
+    "wavesurfer.js": "^8.1.1",
     "xgplayer": "^3.0.27",
     "xlsx": "^0.18.5"
   },

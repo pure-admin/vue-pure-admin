@@ -9,7 +9,7 @@ defineOptions({
 });
 
 const loading = ref(true);
-const wavesurfer = ref(null);
+const wavesurfer = ref<WaveSurfer | null>(null);
 const wavesurferRef = ref();
 // 音频总时长（格式化后 mm:ss）
 const totalTime = ref();
@@ -41,12 +41,12 @@ function init() {
   // 当音频已解码并可以播放时触发
   wavesurfer.value.on("ready", () => {
     if (!wavesurfer.value) return;
-    const { decodedData } = wavesurfer.value;
-    totalSecondTime.value = decodedData.duration;
-    const { m, s } = getTime(decodedData.duration);
+    const duration = wavesurfer.value.getDuration();
+    totalSecondTime.value = duration;
+    const { m, s } = getTime(duration);
     totalTime.value = `${m}:${s}`;
     // 光标位置取中
-    wavesurfer.value.setTime(decodedData.duration / 2);
+    wavesurfer.value.setTime(duration / 2);
     // 设置音频音量（范围0-1）
     // wavesurfer.value.setVolume(1);
   });

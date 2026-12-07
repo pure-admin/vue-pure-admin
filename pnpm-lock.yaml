@@ -192,8 +192,8 @@ importers:
         specifier: 4.6.25
         version: 4.6.25(vue@3.5.47(typescript@6.0.3))
       wavesurfer.js:
-        specifier: ^7.12.12
-        version: 7.12.12
+        specifier: ^8.1.1
+        version: 8.1.1
       xgplayer:
         specifier: ^3.0.27
         version: 3.0.27(core-js@3.51.0)
@@ -5079,8 +5079,8 @@ packages:
     peerDependencies:
       vue: ^3.2.28
 
-  wavesurfer.js@7.12.12:
-    resolution: {integrity: sha512-fyKNuREQTliCl4b9w7pUzpFXQIkX5tcdYu1o6vBdH+NlUXvTxshvfbG2hj8OxDevzQNZlDTHzZGyAT3FhuutWw==}
+  wavesurfer.js@8.1.1:
+    resolution: {integrity: sha512-Bcs4PqL9FKO6UfKBYW2VdDA0uK14TIYMZ2qEouyGKJNRQq4f0Xk9gMHZVyvCTRFtm0lDa16s54C21sAHmZTk+g==}
 
   webpack-virtual-modules@0.6.2:
     resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
@@ -9848,7 +9848,7 @@ snapshots:
       vue: 3.5.47(typescript@6.0.3)
       xe-utils: 3.9.1
 
-  wavesurfer.js@7.12.12: {}
+  wavesurfer.js@8.1.1: {}
 
   webpack-virtual-modules@0.6.2: {}
 
