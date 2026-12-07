@@ -135,7 +135,7 @@
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitejs/plugin-vue-jsx": "^5.1.7",
     "@vue/devtools-api": "^8.2.1",
-    "boxen": "^8.0.1",
+    "boxen": "^9.0.0",
     "code-inspector-plugin": "^2.0.9",
     "cssnano": "^8.0.10",
     "dagre": "^0.8.5",
