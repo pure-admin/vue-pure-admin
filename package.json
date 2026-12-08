@@ -155,10 +155,10 @@
     "rimraf": "^6.1.4",
     "rollup-plugin-visualizer": "^7.3.0",
     "sass": "^1.108.2",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-recommended-vue": "^2.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-prettier": "^5.1.0",
     "svgo": "^4.1.0",
     "tailwindcss": "^4.3.5",
@@ -176,7 +176,7 @@
     "vue-tsc": "^3.4.0"
   },
   "engines": {
-    "node": ">=22.22.1",
+    "node": ">=22.22.2",
     "pnpm": ">=11"
   }
 }
