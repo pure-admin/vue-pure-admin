@@ -110,7 +110,7 @@ useInfiniteScroll(
     class="content"
   >
     <Waterfall :list="list" v-bind="options">
-      <template #item="{ item, url, index }">
+      <template #default="{ item, url, index }">
         <div
           class="bg-gray-900 rounded-lg shadow-md overflow-hidden transition-all duration-300 ease-linear hover:shadow-lg hover:shadow-gray-600 group"
           @click="handleClick(item)"

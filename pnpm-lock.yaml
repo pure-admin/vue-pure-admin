@@ -177,8 +177,8 @@ importers:
         specifier: ^3.0.5
         version: 3.0.5(vue@3.5.47(typescript@6.0.3))
       vue-waterfall-plugin-next:
-        specifier: ^2.6.9
-        version: 2.6.9
+        specifier: ^3.0.1
+        version: 3.0.1
       vue3-danmaku:
         specifier: ^1.6.7
         version: 1.6.7(vue@3.5.47(typescript@6.0.3))
@@ -4745,8 +4745,8 @@ packages:
     peerDependencies:
       vue: ^3.3.0
 
-  vue-waterfall-plugin-next@2.6.9:
-    resolution: {integrity: sha512-b6DGrH39RHPebRIVvj3kxBxJABbQx288YXrhBTpdzeA4aHQmHtqpvH8xwOHO+mkmz4WoXrTA5TapzMXjkVZKfQ==}
+  vue-waterfall-plugin-next@3.0.1:
+    resolution: {integrity: sha512-ggtP0LkDRKABsTflya9l0YE/D2S6MYG+VBgvkVmCwqLanJy6STYCPFumYCujV9/ansxd81GBgwPe6DUegRDT+w==}
 
   vue3-danmaku@1.6.7:
     resolution: {integrity: sha512-1tHJXVkC4T642qejIYfe4aOyAfTiv3OtYbE0HE6UbP4Q/+uUJxPvgx6J/vLe1aCHLrYbxfoEhFCuiw54ijw/hw==}
@@ -9198,7 +9198,7 @@ snapshots:
     dependencies:
       vue: 3.5.47(typescript@6.0.3)
 
-  vue-waterfall-plugin-next@2.6.9: {}
+  vue-waterfall-plugin-next@3.0.1: {}
 
   vue3-danmaku@1.6.7(vue@3.5.47(typescript@6.0.3)):
     dependencies:

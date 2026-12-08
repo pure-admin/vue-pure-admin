@@ -103,7 +103,7 @@
     "vue-tippy": "^6.8.0",
     "vue-types": "^7.1.0",
     "vue-virtual-scroller": "^3.0.5",
-    "vue-waterfall-plugin-next": "^2.6.9",
+    "vue-waterfall-plugin-next": "^3.0.1",
     "vue3-danmaku": "^1.6.7",
     "vue3-puzzle-vcode": "^1.1.7",
     "vuedraggable": "^4.1.0",
