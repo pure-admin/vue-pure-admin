@@ -62,7 +62,8 @@ const GUIDE_STEPS = [
 const tourOpen = ref(false);
 
 const onGuide = () => {
-  intro()
+  intro
+    .tour()
     .setOptions({
       steps: GUIDE_STEPS
     })

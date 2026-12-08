@@ -90,8 +90,8 @@ importers:
         specifier: ^11.12.0
         version: 11.12.0
       intro.js:
-        specifier: ^7.2.0
-        version: 7.2.0
+        specifier: ^8.6.0
+        version: 8.6.0
       js-cookie:
         specifier: ^3.0.8
         version: 3.0.8
@@ -234,9 +234,6 @@ importers:
       '@types/dagre':
         specifier: ^0.7.54
         version: 0.7.54
-      '@types/intro.js':
-        specifier: ^5.1.5
-        version: 5.1.5
       '@types/js-cookie':
         specifier: ^3.0.6
         version: 3.0.6
@@ -1953,9 +1950,6 @@ packages:
   '@types/event-emitter@0.3.5':
     resolution: {integrity: sha512-zx2/Gg0Eg7gwEiOIIh5w9TrhKKTeQh7CPCOPNc0el4pLSwzebA8SmnHwZs2dWlLONvyulykSwGSQxQHLhjGLvQ==}
 
-  '@types/intro.js@5.1.5':
-    resolution: {integrity: sha512-TT1d8ayz07svlBcoqh26sNpQaU6bBpdFcCC+IMZHp46NNX2mYAHAVefM3wCmQSd4UWhhObeMjFByw2IaPKOXlw==}
-
   '@types/js-cookie@3.0.6':
     resolution: {integrity: sha512-wkw9yd1kEXOPnvEeEV1Go1MmxtBJL0RR79aOTAApecWFVu7w0NNXNqhcWgvw2YgZDYadliXkl14pa3WXw5jlCQ==}
 
@@ -3346,8 +3340,8 @@ packages:
     resolution: {integrity: sha512-IBTdIkzZNOpqm7q3dRqJvMaldXjDHWkEDfrwGEQTs5eaQMWV+djAhR+wahyNNMAa+qpbDUhBMVt4ZKNwpPm7xQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  intro.js@7.2.0:
-    resolution: {integrity: sha512-qbMfaB70rOXVBceIWNYnYTpVTiZsvQh/MIkfdQbpA9di9VBfj1GigUPfcCv3aOfsbrtPcri8vTLTA4FcEDcHSQ==}
+  intro.js@8.6.0:
+    resolution: {integrity: sha512-kgQCZ50Ny6sXxBF54/qRMQyTYdNj/bLs7nGUkxZ86jaf+Dc4OnLDa74ee+ViGy01qoXt0M1RQY+c2cHbhAZ3/A==}
 
   is-arrayish@0.2.1:
     resolution: {integrity: sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg==}
@@ -6377,8 +6371,6 @@ snapshots:
 
   '@types/event-emitter@0.3.5': {}
 
-  '@types/intro.js@5.1.5': {}
-
   '@types/js-cookie@3.0.6': {}
 
   '@types/json-schema@7.0.15': {}
@@ -8062,7 +8054,7 @@ snapshots:
 
   ini@6.0.0: {}
 
-  intro.js@7.2.0: {}
+  intro.js@8.6.0: {}
 
   is-arrayish@0.2.1: {}
 
