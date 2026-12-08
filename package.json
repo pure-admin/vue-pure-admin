@@ -125,7 +125,7 @@
     "@types/codemirror": "^5.60.18",
     "@types/dagre": "^0.7.54",
     "@types/js-cookie": "^3.0.6",
-    "@types/node": "^20.19.43",
+    "@types/node": "^26.6.11",
     "@types/nprogress": "^0.2.3",
     "@types/path-browserify": "^1.0.3",
     "@types/qrcode": "^1.5.6",
@@ -136,7 +136,7 @@
     "@vue/devtools-api": "^8.2.1",
     "boxen": "^9.0.0",
     "code-inspector-plugin": "^2.0.9",
-    "cssnano": "^8.0.10",
+    "cssnano": "^10.0.2",
     "dagre": "^0.8.5",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
@@ -175,7 +175,7 @@
     "vue-tsc": "^3.4.1"
   },
   "engines": {
-    "node": ">=22.22.2",
+    "node": ">=22.22.3",
     "pnpm": ">=11"
   }
 }
